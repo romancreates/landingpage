@@ -1,0 +1,94 @@
+/* VARIABLES DE DISEÑO (GUÍA DE ESTILO) */
+:root {
+    /* Fondo: Un blanco hueso/crema muy sutil, cálido */
+    --color-fondo: #f9f7f5;       
+    
+    /* Texto: Gris oscuro con un toque café */
+    --color-texto: hsl(30, 100%, 99%);       
+    
+    /* Primario: Terracota (Naranja/Café). Profesional y que inspira calma*/
+    --color-primario: #5966CE;    
+    
+    --fuente-principal: 'Instrument Sans', sans-serif; 
+}
+
+/* --- CONFIGURACIÓN GENERAL --- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--fuente-principal);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    
+    /* Truco de Flexbox para centrar todo en medio de la pantalla */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Altura completa de la ventana */
+    text-align: center;
+}
+
+/* --- ESTILOS ESPECÍFICOS --- */
+.contenedor-principal {
+    max-width: 600px; /* Que no se estire demasiado a los lados */
+    padding: 40px;
+    text-align: center;
+    background-color: #9DA2D4; /* Tarjeta blanca */
+    border-radius: 20px;     /* Bordes redondeados */
+    box-shadow: 0 10px 25px rgba(155, 153, 153, 0.539); /* Sombra muy suave con tinte cálido */
+}
+
+.logo {
+    margin-bottom: 10px;
+    border-radius: 8px;
+    height: 100px;
+    width: 250px;
+
+}
+
+.titulo-principal {
+    font-size: 2.5rem; /* Tamaño grande */
+    color: var(--color-primario); /* variable de color */
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.descripcion {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #fffefd; /* Gris cálido para el texto secundario */
+    margin-bottom: 30px;
+}
+
+.separador {
+    height: 4px;
+    width: 50px;
+    background-color: var(--color-primario);
+    margin: 0 auto 30px auto; /* Centrado horizontalmente */
+    border-radius: 2px;
+}
+
+.creditos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 0.9rem;
+    color: #ffffff; /* Color suave para créditos */
+    border-top: 1px solid #eaeaea;
+    padding-top: 20px;
+}
+
+.nombres {
+    font-weight: bold;
+    color: var(--color-texto);
+    font-size: 1rem;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+
+.template{
+    font-weight: bold;
+    color: var(--color-texto);
+    font-size: 0.5rem;
+}
